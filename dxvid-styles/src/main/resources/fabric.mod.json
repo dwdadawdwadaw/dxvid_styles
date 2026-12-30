@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"dxvidstyles","version":"1.0.0","name":"Dxvid Styles","environment":"client",
+"entrypoints":{"client":["de.dxvid.styles.DxvidStyles"]},
+"depends":{"fabricloader":">=0.18.0","minecraft":"1.21.11","fabric-api":"*","java":">=21"}}

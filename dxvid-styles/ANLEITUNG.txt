@@ -1,0 +1,9 @@
+Dxvid Styles 1.0.0 (Fabric, Minecraft Java 1.21.11)
+
+JAR bauen, Weg 1 (am PC): JDK 21 und Gradle 9.2 installieren, im Ordner "gradle build" ausführen.
+JAR bauen, Weg 2 (online): Ordnerinhalt in ein GitHub-Repository hochladen (inklusive .github),
+unter "Actions" den Lauf öffnen und das Artefakt "dxvid-styles" herunterladen.
+
+Installieren: Fabric Loader + Fabric API, dann die JAR (ohne "sources") in den Ordner "mods".
+Im Spiel: Taste G drücken, Styles wählen, "Anwenden".
+Das Pack "dxvid-styles" muss in der Ressourcenpaket-Liste über deinem eigenen Pack liegen.
